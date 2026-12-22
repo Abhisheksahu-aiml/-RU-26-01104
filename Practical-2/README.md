@@ -1,0 +1,1 @@
+Here's fuller content for your event registration page. Replace anything in [brackets] with your college's details, and change any rules or events that don't apply.Your form will show these details when opened in a browser, but Submit won't save registrations anywhere yet. For that you'd need a backend or a form service, which I can help you set up if you like.
